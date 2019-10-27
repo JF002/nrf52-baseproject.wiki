@@ -1,4 +1,4 @@
-# Intrudoction
+# Introduction
 This tutorial explains the steps I took to build, program and debug my NRF52 project using CMake, CLion and a J-Link debug probe.
 I've tested these steps on the NRF52-DK (and its embedded J-Link probe), and I'm using the NRF52-SDK version 15.3.0.
 
